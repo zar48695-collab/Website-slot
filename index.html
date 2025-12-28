@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP SLOT ONLINE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">GOLDEN<span>SLOT</span></div>
+        <div class="user-info">
+            <div class="balance-box">
+                <small>SALDO UTAMA</small>
+                <p>IDR <span id="balance">100.000</span></p>
+            </div>
+            <button onclick="topUp()" class="nav-btn deposit">DEPOSIT</button>
+        </div>
+    </header>
+
+    <main class="game-area">
+        <div class="slot-machine">
+            <div class="reels-container">
+                <div class="reel" id="reel1">💎</div>
+                <div class="reel" id="reel2">💎</div>
+                <div class="reel" id="reel3">💎</div>
+                <div class="win-line"></div>
+            </div>
+
+            <div class="control-panel">
+                <div class="info-bet">
+                    <label>TOTAL BET</label>
+                    <input type="number" id="bet-amount" value="5000" step="1000">
+                </div>
+                
+                <button id="spin-btn" class="spin-main">SPIN</button>
+
+                <div class="info-win">
+                    <label>LAST WIN</label>
+                    <p id="last-win">0</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="side-panel">
+            <div class="tabs">
+                <button class="tab-btn active">RIWAYAT</button>
+                <button onclick="withdraw()" class="tab-btn">WITHDRAW</button>
+            </div>
+            <ul id="history-list" class="log-list"></ul>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
